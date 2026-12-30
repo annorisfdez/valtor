@@ -18,33 +18,31 @@
 
 <!-- Status & Architecture Shields -->
 <p>
-  <a href="https://annoris.github.io/valtor/"><img src="https://img.shields.io/badge/Live_Atelier_Flagship-annoris.github.io%2Fvaltor-0F2B28?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Atelier Flagship" /></a>
-  <a href="https://github.com/annoris/valtor/stargazers"><img src="https://img.shields.io/github/stars/annoris/valtor?style=for-the-badge&logo=github&color=101010" alt="GitHub Stars" /></a>
+  <a href="https://annorisfdez.github.io/valtor/"><img src="https://img.shields.io/badge/Live_Atelier_Flagship-annorisfdez.github.io%2Fvaltor-0F2B28?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Atelier Flagship" /></a>
+  <a href="https://github.com/annorisfdez/valtor/stargazers"><img src="https://img.shields.io/github/stars/annoris/valtor?style=for-the-badge&logo=github&color=101010" alt="GitHub Stars" /></a>
   <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite_8-Zero_Config_Bundle-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 8" /></a>
   <a href="https://gsap.com/"><img src="https://img.shields.io/badge/GSAP_3.15-ScrollTrigger_Choreography-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP 3.15" /></a>
   <a href="https://lenis.darkroom.engineering/"><img src="https://img.shields.io/badge/Lenis_1.3-60FPS_Inertial_Scroll-000000?style=for-the-badge" alt="Lenis Smooth Scroll" /></a>
   <a href="https://bun.sh/"><img src="https://img.shields.io/badge/Bun-Native_Runtime-FBF0DF?style=for-the-badge&logo=bun&logoColor=black" alt="Bun Runtime" /></a>
-  <a href="#-solana-sponsorship--commercial-licensing"><img src="https://img.shields.io/badge/Solana-Web3_Ready-14F195?style=for-the-badge&logo=solana&logoColor=black" alt="Solana Web3 Ready" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-101010?style=for-the-badge" alt="Proprietary License" /></a>
 </p>
 
 <!-- Viral Social Share Triggers -->
 <p>
-  <a href="https://twitter.com/intent/tweet?text=Check%20out%20VALTOR%20V9%20Aquila%20%E2%80%94%20an%20editorial%20Swiss%20luxury%20automotive%20flagship%20built%20with%20GSAP%20ScrollTrigger%2C%20Lenis%20smooth%20scroll%2C%20and%20zero%20UI%20frameworks!&url=https%3A%2F%2Fgithub.com%2Fannoris%2Fvaltor"><img src="https://img.shields.io/badge/Share_on_X-000000?style=flat-square&logo=x&logoColor=white" alt="Share on X" /></a>
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://github.com/annoris/valtor"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
-  <a href="https://reddit.com/submit?url=https://github.com/annoris/valtor&title=VALTOR%20V9%20Aquila%20%E2%80%94%2060fps%20GSAP%20%2B%20Lenis%20Luxury%20Automotive%20Flagship"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Share on Reddit" /></a>
-  <a href="#-solana-sponsorship--commercial-licensing"><img src="https://img.shields.io/badge/Sponsor_via_Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Sponsor via Solana" /></a>
+  <a href="https://twitter.com/intent/tweet?text=Check%20out%20VALTOR%20V9%20Aquila%20%E2%80%94%20an%20editorial%20Swiss%20luxury%20automotive%20flagship%20built%20with%20GSAP%20ScrollTrigger%2C%20Lenis%20smooth%20scroll%2C%20and%20zero%20UI%20frameworks!&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Fvaltor"><img src="https://img.shields.io/badge/Share_on_X-000000?style=flat-square&logo=x&logoColor=white" alt="Share on X" /></a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://github.com/annorisfdez/valtor"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
+  <a href="https://reddit.com/submit?url=https://github.com/annorisfdez/valtor&title=VALTOR%20V9%20Aquila%20%E2%80%94%2060fps%20GSAP%20%2B%20Lenis%20Luxury%20Automotive%20Flagship"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Share on Reddit" /></a>
 </p>
 
 <br />
 
 <h3>🎬 Live 60fps Scroll Walkthrough</h3>
 
-<a href="https://annoris.github.io/valtor/">
+<a href="https://annorisfdez.github.io/valtor/">
   <img src="./docs/valtor-live-showcase.gif" alt="VALTOR V9 Aquila — Live 60fps Scroll Walkthrough (GSAP ScrollTrigger + Lenis Smooth Scroll)" width="100%" />
 </a>
 
-<sub><strong>Live Flagship Capture</strong> — Real-time recording of the <strong>VALTOR V9 Aquila</strong> digital atelier (<a href="https://annoris.github.io/valtor/">click to experience live</a>): Lenis 1.3 inertial scroll, GSAP 3.15 ScrollTrigger choreography, 3-layer spatial parallax, clip-path dark feature cinema, heritage archival collage, and split-screen boutique.</sub>
+<sub><strong>Live Flagship Capture</strong> — Real-time recording of the <strong>VALTOR V9 Aquila</strong> digital atelier (<a href="https://annorisfdez.github.io/valtor/">click to experience live</a>): Lenis 1.3 inertial scroll, GSAP 3.15 ScrollTrigger choreography, 3-layer spatial parallax, clip-path dark feature cinema, heritage archival collage, and split-screen boutique.</sub>
 
 <br /><br />
 
@@ -81,7 +79,7 @@ Built with **100% pure modular ES Modules**, **GSAP 3.15 + ScrollTrigger**, **Le
 3. [Motion Engine & System Architecture](#-motion-engine--system-architecture)
 4. [Design System & Swiss Typographic Tokens](#-design-system--swiss-typographic-tokens)
 5. [Live Interactive Flagship & Architecture Overview](#-live-interactive-flagship--architecture-overview)
-6. [Solana Sponsorship & Commercial Licensing](#-solana-sponsorship--commercial-licensing)
+6. [ Sponsorship & Commercial Licensing](#--sponsorship--commercial-licensing)
 7. [Roadmap & Contribution Guidelines](#-roadmap--contribution-guidelines)
 
 ---
@@ -444,7 +442,7 @@ Defined in `src/styles/tokens.css` and documented in [`docs/BRAND_SPEC.md`](./do
 
 > [!IMPORTANT]
 > **Proprietary Showcase Repository (`All Rights Reserved`):**
-> - **Live Flagship Showcase:** Experience the live 60fps production flagship at **[https://annoris.github.io/valtor/](https://annoris.github.io/valtor/)** and inspect all 15 visual assets, design tokens, and architectural blueprints right here in this public showcase repository.
+> - **Live Flagship Showcase:** Experience the live 60fps production flagship at **[https://annorisfdez.github.io/valtor/](https://annorisfdez.github.io/valtor/)** and inspect all 15 visual assets, design tokens, and architectural blueprints right here in this public showcase repository.
 > - **Proprietary Source Code:** The complete production source code (`src/animations/`, `src/components/`, `src/data/`, `src/styles/`, `src/main.js`, `index.html`, `vite.config.js`, and `package.json`) is proprietary intellectual property (**All Rights Reserved**). Unauthorized scraping, reverse-engineering, cloning, or redistribution is strictly prohibited.
 > - **Commercial Licensing:** For agency white-label licensing, enterprise deployments, or custom flagship adaptations, please contact the author directly. See [`LICENSE`](./LICENSE).
 
@@ -455,50 +453,17 @@ Defined in `src/styles/tokens.css` and documented in [`docs/BRAND_SPEC.md`](./do
 
 ---
 
-## 💎 Solana Sponsorship & Commercial Licensing
-
-If you would like to **voluntarily sponsor** ongoing luxury creative engineering and showcase maintenance, you can contribute in seconds by scanning our official **Receive SOL** QR code below.
-
-<div align="center">
-
-### Scan to Sponsor with Any Solana Wallet (`SOL`)
-
-<p>
-  <img src="https://img.shields.io/badge/Network-Solana_Mainnet--Beta-14F195?style=for-the-badge&logo=solana&logoColor=black" alt="Solana Mainnet" />
-  <img src="https://img.shields.io/badge/Accepted_Tokens-SOL_%7C_USDC_(SPL)-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Accepted Tokens" />
-  <img src="https://img.shields.io/badge/Settlement-Instant_QR_Scan-000000?style=for-the-badge" alt="Instant QR Scan" />
-</p>
-
-<a href="#">
-</a>
-
-<br />
-
-```text
-
-```
-
-<sub><strong>Voluntary Sponsorship:</strong> Scan the QR code above with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet (or copy the Solana address above) to send <strong>SOL</strong> or <strong>USDC (SPL)</strong>.</sub>
-
-</div>
-
-> [!NOTE]
-> Voluntary sponsorships support ongoing R&D and showcase maintenance; they do not grant proprietary source code access or commercial usage rights. Commercial white-label licensing is granted exclusively via direct written agreement with the author (see [`LICENSE`](./LICENSE) and [`SPONSORS.md`](./SPONSORS.md)).
-
----
-
 ## 🗺️ Roadmap & Contribution Guidelines
 
 ```mermaid
 flowchart LR
     P1["Phase 1: Core Flagship (Complete)"] --> P2["Phase 2: WebGL Shader Showroom"]
-    P2 --> P3["Phase 3: Solana Pay Concierge Checkout"]
+ P2 --> P3["Phase 3: Concierge Checkout"]
     P3 --> P4["Phase 4: Multi-Language Atelier (EN/FR/DE/IT)"]
 ```
 
 - [x] **Phase 1:** Complete 8-section editorial narrative, custom `SplitText` engine, 3-layer parallax gallery, dual-axis heritage collage, inline kinetic film player, and reactive shopping bag drawer.
 - [ ] **Phase 2:** Interactive 3D / WebGL coachwork paint & cognac leather configurator for the V9 Aquila.
-- [ ] **Phase 3:** Direct **Solana Pay** QR modal inside the Boutique Shopping Bag drawer for instant on-chain collector edition checkout.
 - [ ] **Phase 4:** Multilingual Swiss localization (`EN`, `FR`, `DE`, `IT`) with persistent locale switching.
 
 ### Contributing & Governance
@@ -528,22 +493,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| [**`lumenpitch`**](https://github.com/annoris/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| [**`lumenpitch`**](https://github.com/annorisfdez/lumenpitch) | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| **`valtor`** *(You are here)* | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| **`valtor`** *(You are here)* | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
