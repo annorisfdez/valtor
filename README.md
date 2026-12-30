@@ -469,14 +469,13 @@ If you would like to **voluntarily sponsor** ongoing luxury creative engineering
   <img src="https://img.shields.io/badge/Settlement-Instant_QR_Scan-000000?style=for-the-badge" alt="Instant QR Scan" />
 </p>
 
-<a href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm">
-  <img src="./public/images/solana-pay-qr.png" alt="Official Receive SOL QR Code — 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" width="320" />
+<a href="#">
 </a>
 
 <br />
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 <sub><strong>Voluntary Sponsorship:</strong> Scan the QR code above with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet (or copy the Solana address above) to send <strong>SOL</strong> or <strong>USDC (SPL)</strong>.</sub>
@@ -499,7 +498,7 @@ flowchart LR
 
 - [x] **Phase 1:** Complete 8-section editorial narrative, custom `SplitText` engine, 3-layer parallax gallery, dual-axis heritage collage, inline kinetic film player, and reactive shopping bag drawer.
 - [ ] **Phase 2:** Interactive 3D / WebGL coachwork paint & cognac leather configurator for the V9 Aquila.
-- [ ] **Phase 3:** Direct **Solana Pay** QR modal inside the Boutique Shopping Bag drawer for instant on-chain collector edition checkout (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`).
+- [ ] **Phase 3:** Direct **Solana Pay** QR modal inside the Boutique Shopping Bag drawer for instant on-chain collector edition checkout.
 - [ ] **Phase 4:** Multilingual Swiss localization (`EN`, `FR`, `DE`, `IT`) with persistent locale switching.
 
 ### Contributing & Governance

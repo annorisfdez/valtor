@@ -70,4 +70,4 @@ Verify the following in a headless or desktop browser:
 
 ## 5. Supporting the Project
 
-If you would like to voluntarily sponsor ongoing motion engineering research and showcase maintenance, you may contribute via **Solana (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`)**. Full details are available in [`SPONSORS.md`](../SPONSORS.md). For commercial licensing inquiries, please contact the author directly (see [`LICENSE`](../LICENSE)).
+If you would like to voluntarily sponsor ongoing motion engineering research and showcase maintenance, you may contribute via **Solana**. Full details are available in [`SPONSORS.md`](../SPONSORS.md). For commercial licensing inquiries, please contact the author directly (see [`LICENSE`](../LICENSE)).

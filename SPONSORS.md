@@ -1,6 +1,5 @@
 # Sponsors & Institutional Patrons
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
 [![License](https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-101010?style=for-the-badge)](./LICENSE)
 
 The **VALTOR — V9 Aquila Digital Flagship** is engineered with an uncompromising commitment to Swiss typographic precision, zero-bloat Vanilla ES2022+ modular architecture, and 60fps GSAP + Lenis scroll choreography.
@@ -14,16 +13,15 @@ This public repository (`annoris/valtor`) serves as the **Official Architecture 
 Voluntary sponsorships are accepted on the **Solana Mainnet-Beta** network (**SOL** & **SPL USDC**):
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 <p align="left">
-  <a href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm">
-    <img src="./public/images/solana-pay-qr.png" alt="Scan to Sponsor on Solana — 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" width="280" />
-  </a>
+  <a href="#">
+</a>
 </p>
 
-- **Direct Explorer Link:** [https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+- **Direct Explorer Link:** [#](#)
 - **Licensing Terms:** See [`LICENSE`](./LICENSE). Voluntary sponsorships do not grant proprietary source code access or commercial usage rights. Commercial licensing is available exclusively via direct written agreement with the author.
 
 ---

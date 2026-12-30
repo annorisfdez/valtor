@@ -20,7 +20,7 @@ This project is a purely client-side static frontend showcase built with **Vanil
 - **DOM Sanitization & Integrity:** All editorial copy and media paths are sourced from immutable static data manifests (`src/data/brandData.js`), preventing untrusted user-supplied HTML injection (`XSS`).
 - **Official Treasury Verification:** The sole official Solana (SOL / SPL USDC) payment and sponsorship wallet address associated with this project is:
   ```text
-  3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+  
   ```
   Always verify this exact address in [`SPONSORS.md`](../SPONSORS.md) and [`.github/FUNDING.yml`](./FUNDING.yml) before executing any on-chain transaction.
 
